@@ -1,0 +1,18 @@
+[package]
+name = "ara1191"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1191 Healthy Relationships Guide - local six-pillar guide, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1191"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1191"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
